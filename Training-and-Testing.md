@@ -14,14 +14,14 @@
 -->
 ## How to Train
 #### Train SR models
-1. Prepare datasets, usually the DIV2K dataset. More details are in [DATASETS.md](https://github.com/open-mmlab/mmsr/datasets/DATASETS.md). 
+1. Prepare datasets, usually the DIV2K dataset. More details are in [DATASETS.md](https://github.com/open-mmlab/mmsr/blob/master/datasets/DATASETS.md). 
 1. Modify the configuration file `options/train/train_SRResNet.yml`
 1. Run the command: `python train.py -opt options/train/train_SRResNet.yml`
 
 #### Train ESRGAN (SRGAN) models
 We use a PSNR-oriented pre-trained SR model to initialize the parameters for better quality and faster convergence.
 
-1. Prepare datasets, usually the DIV2K dataset. More details are in [DATASETS.md](https://github.com/open-mmlab/mmsr/datasets/DATASETS.md).
+1. Prepare datasets, usually the DIV2K dataset. More details are in [DATASETS.md](https://github.com/open-mmlab/mmsr/blob/master/datasets/DATASETS.md).
 1. Prepare the PSNR-oriented pre-trained model. You can use the `RRDB_PSNR_x4.pth` as the pretrained model. 
 1. Modify the configuration file  `options/train/train_ESRGAN.yml`
 1. Run the command: `python train.py -opt options/train/train_ESRGAN.yml`
