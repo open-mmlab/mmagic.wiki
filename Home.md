@@ -1,1 +1,1 @@
-Welcome to the mmsr wiki!
+Welcome to wiki!
