@@ -1,4 +1,6 @@
-# FAQ
+## Contribution guidelines in MMCV
+[en](https://github.com/open-mmlab/mmcv/blob/master/docs/en/community/pr.md)
+[zh_cn](https://github.com/open-mmlab/mmcv/blob/master/docs/zh_cn/community/pr.md)
 
 ## How to make pull requests for MMEditing 
 
