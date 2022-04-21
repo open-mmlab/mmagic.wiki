@@ -1,3 +1,14 @@
+# FAQ
+
+## How to make pull requests for MMEditing 
+
+## How to pass all checks
+
+### Pass linting
+
+#### Configure pre-commit hooks
+
+
 # General
 
 [OpenMMLab contribution guidelines](https://github.com/open-mmlab/mmcv/blob/master/CONTRIBUTING.md)
