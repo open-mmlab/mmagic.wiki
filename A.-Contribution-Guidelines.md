@@ -1,6 +1,8 @@
-## Contribution guidelines in MMCV
+# General Guidelines
 
-## How to make pull requests for MMEditing 
+[OpenMMLab contribution guidelines](https://github.com/open-mmlab/mmcv/blob/master/CONTRIBUTING.md)
+
+# How to make pull requests for MMEditing 
 
 We refer uses to the documentation of MMCV.
 
@@ -17,9 +19,6 @@ We refer uses to the documentation of MMCV.
 1. Remember to add some docstring if you have modified the argument list of a function. 
 1. Remember to some docs, if you have modified some command line tools.
 
-# General
-
-[OpenMMLab contribution guidelines](https://github.com/open-mmlab/mmcv/blob/master/CONTRIBUTING.md)
 
 # Windows compatibility
 
