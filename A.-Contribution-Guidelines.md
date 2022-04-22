@@ -4,9 +4,7 @@
 
 We refer uses to the documentation of MMCV.
 
-[In English](https://mmcv.readthedocs.io/en/latest/community/pr.html)
-
-[In Chinese](https://mmcv.readthedocs.io/zh_CN/latest/community/pr.html)
+[English Version](https://mmcv.readthedocs.io/en/latest/community/pr.html) | [Chinese Version](https://mmcv.readthedocs.io/zh_CN/latest/community/pr.html)
 
 ## How to pass all checks
 
