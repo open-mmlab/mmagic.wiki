@@ -12,7 +12,10 @@ We refer uses to the documentation of MMCV.
 
 #### Configure pre-commit hooks
 
+## Check List 
 
+1. Add some docstring if you have modified the argument list of a function. 
+1. Add some docs, if you have modified some command line tools.
 
 # General
 
