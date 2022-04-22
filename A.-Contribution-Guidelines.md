@@ -1,15 +1,19 @@
 ## Contribution guidelines in MMCV
-[en](https://github.com/open-mmlab/mmcv/blob/master/docs/en/community/pr.md)
-
-[zh_cn](https://github.com/open-mmlab/mmcv/blob/master/docs/zh_cn/community/pr.md)
 
 ## How to make pull requests for MMEditing 
+
+We refer uses to the documentation of MMCV.
+
+[In English](https://mmcv.readthedocs.io/en/latest/community/pr.html)
+
+[In Chinese](https://mmcv.readthedocs.io/zh_cn/latest/community/pr.html)
 
 ## How to pass all checks
 
 ### Pass linting
 
 #### Configure pre-commit hooks
+
 
 
 # General
