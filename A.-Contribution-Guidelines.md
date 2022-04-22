@@ -14,8 +14,8 @@ We refer uses to the documentation of MMCV.
 
 ## Check List 
 
-1. Add some docstring if you have modified the argument list of a function. 
-1. Add some docs, if you have modified some command line tools.
+1. Remember to add some docstring if you have modified the argument list of a function. 
+1. Remember to some docs, if you have modified some command line tools.
 
 # General
 
